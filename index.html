@@ -19,64 +19,219 @@
         </head>
 
         <body>
-            <nav class="navbar navbar-expand-lg">
-                <div class="container">
-                    <!-- Brand -->
-                    <span class="navbar-brand mb-0" id="navbar_logo">Daniella Akpoguma</span>
-
-                    <!-- Hamburger button for mobile (yellow SVG) -->
-                    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarLinks"
-                        aria-controls="navbarLinks" aria-expanded="false" aria-label="Toggle navigation">
-                        <span>
-                            <svg xmlns="http://www.w3.org/2000/svg" width="30" height="30" fill="none" stroke="#FFDC49" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24">
-                                <line x1="3" y1="6" x2="21" y2="6"></line>
-                                <line x1="3" y1="12" x2="21" y2="12"></line>
-                                <line x1="3" y1="18" x2="21" y2="18"></line>
-                            </svg>
-                        </span>
-                    </button>
-
-                    <!-- Navbar links -->
-                    <div class="collapse navbar-collapse" id="navbarLinks">
-                        <ul class="navbar-nav ms-auto d-flex flex-row flex-lg-row align-items-center gap-4">
-                            <li class="nav-item">
-                                <a class="nav-link" href="https://www.linkedin.com/in/daniella-akpoguma-943b69238/" target="_blank">LinkedIn</a>
-                            </li>
-                            <li class="nav-item">
-                                <a class="nav-link" href="https://github.com/daniellaakpoguma" target="_blank">GitHub</a>
-                            </li>
-                             <li class="nav-item">
-                                <a class="nav-link" href="https://www.datascienceportfol.io/daniellaakpogumaa">Portfolio</a>
-                            </li>
-                            <li class="nav-item">
-                                <a class="nav-link" href="mailto:daniellaakpogumaa@gmail.com?subject=Hello%20Daniella">Contact Me</a>
-                            </li>
-                        </ul>
-                    </div>
-                </div>
+            <nav class="navbar" aria-label="My links">
+                <ul class="nav-icons">
+                    <li><a href="https://www.linkedin.com/in/daniella-akpoguma-943b69238/" aria-label="LinkedIn" title="LinkedIn" target="_blank" rel="noopener"><i class="fa fa-linkedin-square" aria-hidden="true"></i></a></li>
+                    <li><a href="https://github.com/daniellaakpoguma" aria-label="GitHub" title="GitHub" target="_blank" rel="noopener"><i class="fa fa-github" aria-hidden="true"></i></a></li>
+                    <li><a href="https://www.datascienceportfol.io/daniellaakpogumaa" aria-label="Portfolio" title="Portfolio" target="_blank" rel="noopener"><i class="fa fa-briefcase" aria-hidden="true"></i></a></li>
+                </ul>
             </nav>
 
 
 
-        <!--HOME Section-->
-        <div class="home">
-           <img src="character.png" alt="Character image" class="character-img">
-                <div class="home-p">
+        <!--HERO Section-->
+        <section class="hero">
+            <h1>Daniella <span>Akpoguma</span></h1>
+            <button type="button" onclick="openResume()">RESUME <i class="fa" aria-hidden="true">&#xf019;</i></button>
+        </section>
+
+        <!--ABOUT Section-->
+        <section class="about" id="about" aria-labelledby="about-title">
+            <div class="about-wrap">
+                <img src="character.png" alt="Cartoon portrait of Daniella" class="character-img">
+                <div class="about-text">
+                    <h2 id="about-title">about me</h2>
                     <p>
-                        hello! i'm <span class="highlight">daniella akpoguma</span> 👋, a <span class="highlight">computer science & business administration student</span> @ SMU. 
-                        i’ve spent the past few years working in retail, where i learned how to communicate clearly, 
-                        solve problems quickly, and manage my time effectively. when i’m not working or studying, 
-                        you can find me reading books, watching movies at the cinema, eating with a youtube video in front of me, 
-                        or designing fun graphics in canva. i’m curious,creative, and love figuring out 
-                        how things work — whether it’s an app, a website, or a new idea for a project.
+                        hey, i’m daniella 👋 i study <span class="highlight">computer science & business administration</span> at SMU,
+                        and i like being the person who connects the two.
+                    </p>
+                    <p>
+                        this year i went from answering help desk calls, to planning a campus thrift hub, to testing software
+                        at an energy company. what i liked most in all three was figuring out how something works, then making
+                        it easier for other people to use.
+                    </p>
+                    <p>
+                        when i’m not working or studying, i’m probably reading, at the cinema, designing something in canva,
+                        or eating with a youtube video in front of me.
                     </p>
                 </div>
-           <button  onclick="openResume()">RESUME <i style="font-size:20px" class="fa">&#xf019;</i></button>
-        </div> 
-        
+            </div>
+        </section>
+
+        <!--EDUCATION Section-->
+        <section class="education" id="education" aria-labelledby="education-title">
+            <div class="edu-wrap">
+                <h2 id="education-title">my education</h2>
+                <ul class="edu-list">
+                    <li>
+                        <div class="edu-art">
+                            <svg viewBox="0 0 120 120" aria-hidden="true" fill="none" stroke="#000" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+                                <rect x="14" y="94" width="92" height="20" rx="5" fill="#070e73"/>
+                                <path d="M30 94v20" stroke="#fff" stroke-width="4"/>
+                                <rect x="22" y="74" width="80" height="20" rx="5" fill="#FFDC49"/>
+                                <path d="M88 74v20"/>
+                                <g>
+                                    <path d="M36 42v22c0 11 48 11 48 0V42" fill="#fff"/>
+                                    <path d="M60 14l48 21-48 21-48-21z" fill="#fff"/>
+                                    <path d="M60 35l38 8v18"/>
+                                    <circle cx="98" cy="65" r="5" fill="#FFDC49"/>
+                                </g>
+                            </svg>
+                        </div>
+                        <div>
+                            <span class="edu-date">2025 – 2027</span>
+                            <h3>Saint Mary’s University</h3>
+                            <p>bachelor of science, computing science &amp; business administration</p>
+                            <p class="edu-extra">GPA 4.19 / 4.3</p>
+                        </div>
+                    </li>
+                    <li>
+                        <div class="edu-art">
+                            <svg viewBox="0 0 120 120" aria-hidden="true" fill="none" stroke="#000" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+                                <g>
+                                    <rect x="20" y="26" width="80" height="68" fill="#fff"/>
+                                    <path d="M34 44h24M34 57h20M34 70h24" stroke-width="4"/>
+                                    <path d="M71 66l-3 16 9-5 9 5-3-16" fill="#070e73" stroke-width="4"/>
+                                    <circle cx="77" cy="58" r="11" fill="#FFDC49" stroke-width="4"/>
+                                </g>
+                                <rect x="10" y="14" width="100" height="17" rx="8.5" fill="#FFDC49"/>
+                                <rect x="10" y="90" width="100" height="17" rx="8.5" fill="#FFDC49"/>
+                            </svg>
+                        </div>
+                        <div>
+                            <span class="edu-date">2022 – 2025</span>
+                            <h3>Algonquin College</h3>
+                            <p>advanced diploma in computer engineering technology</p>
+                            <p class="edu-extra">graduated with honours, GPA 3.89</p>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+        <!--EXPERIENCE Section-->
+        <section class="experience" id="experience" aria-labelledby="experience-title">
+            <div class="exp-wrap">
+                <h2 id="experience-title">my experience</h2>
+                <!-- click a stop to open it; opening one closes the others -->
+                <ol class="exp-timeline">
+                    <li class="exp-item">
+                        <span class="exp-date">sep – dec 2026</span>
+                        <details class="exp-card" name="experience" open>
+                            <summary>
+                                <span class="exp-node"><svg class="exp-icon" viewBox="0 0 80 80" aria-hidden="true" stroke="#000" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path class="exp-fill" d="M47 6L15 45h21l-5 29 34-42H43z"/></svg></span>
+                                <span class="exp-heading">
+                                    <span class="exp-company">Emera Energy</span>
+                                    <span class="exp-role">business systems analyst co-op</span>
+                                </span>
+                            </summary>
+                            <p>i was on a small team that worked on making things run better inside the company. my first big project was reworking how new employees get onboarded in ServiceNow. i helped gather what 9 different departments needed, then wrote and ran 70+ test cases before it launched, and it’s live now! after that, i worked on tidying up the IT team’s SharePoint site and on a Copilot Studio agent that helps people find what they’re looking for in it.</p>
+                        </details>
+                    </li>
+                    <li class="exp-item">
+                        <span class="exp-date">jul – aug 2026</span>
+                        <details class="exp-card" name="experience">
+                            <summary>
+                                <span class="exp-node"><svg class="exp-icon" viewBox="0 0 80 80" aria-hidden="true" stroke="#000" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path class="exp-fill" d="M28 11L6 24l8 17 8-4v33h36V37l8 4 8-17-22-13c-2 6-6 9-12 9s-10-3-12-9z"/><path fill="none" stroke-width="4" d="M31 45a10 10 0 0 1 17-5M49 50a10 10 0 0 1-17 5M49 33v8h-8M31 62v-8h8"/></svg></span>
+                                <span class="exp-heading">
+                                    <span class="exp-company">Divert NS</span>
+                                    <span class="exp-role">intern, textile waste diversion</span>
+                                </span>
+                            </summary>
+                            <p>i got this internship by winning 1st place in a pitch competition with my idea, Divert on Campus: a thrift and reuse hub run by students. i spent the summer turning it into a real plan and talking to 30+ Nova Scotia businesses and 5 post-secondary schools about getting involved. i also researched about 1,190 brands that turn up in Canadian textile bins, and turned textile collection data into charts and maps that policymakers and companies can use.</p>
+                        </details>
+                    </li>
+                    <li class="exp-item">
+                        <span class="exp-date">apr – aug 2026</span>
+                        <details class="exp-card" name="experience">
+                            <summary>
+                                <span class="exp-node"><svg class="exp-icon" viewBox="0 0 80 80" aria-hidden="true" stroke="#000" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path fill="none" d="M16 44V38a24 24 0 0 1 48 0v6M64 62c0 7-7 11-16 11"/><rect class="exp-fill" x="7" y="40" width="18" height="25" rx="7"/><rect class="exp-fill" x="55" y="40" width="18" height="25" rx="7"/><circle class="exp-fill" cx="43" cy="73" r="4"/></svg></span>
+                                <span class="exp-heading">
+                                    <span class="exp-company">Supercity</span>
+                                    <span class="exp-role">help desk intern</span>
+                                </span>
+                            </summary>
+                            <p>i was one of the people you’d reach when something at work stopped working. i helped out around 30 different client organizations by phone and remote session, with everything from forgotten passwords and stubborn printers to a new laptop that wouldn’t connect to the VPN. i also set up accounts for new employees, and added what i learned to a shared knowledge base so the next interns would have somewhere to start.</p>
+                        </details>
+                    </li>
+                </ol>
+            </div>
+        </section>
+
+        <!--PROJECTS Section-->
+        <section class="projects" id="projects" aria-labelledby="projects-title">
+            <div class="proj-head">
+                <h2 id="projects-title">my projects</h2>
+                <div class="proj-arrows">
+                    <button type="button" class="proj-prev" aria-label="previous projects"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg></button>
+                    <button type="button" class="proj-next" aria-label="more projects"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l7 7-7 7"/></svg></button>
+                </div>
+            </div>
+            <div class="proj-filters" role="group" aria-label="filter projects by tech">
+                <button type="button" data-filter="" aria-pressed="true">all</button>
+                <button type="button" data-filter="Python" aria-pressed="false">Python</button>
+                <button type="button" data-filter="SQL" aria-pressed="false">SQL</button>
+                <button type="button" data-filter="Excel" aria-pressed="false">Excel</button>
+                <button type="button" data-filter="Power BI" aria-pressed="false">Power BI</button>
+            </div>
+            <!-- slides sideways: swipe, scroll, or use the arrows -->
+            <div class="proj-slider" tabindex="0" role="region" aria-labelledby="projects-title">
+                <ul class="proj-list">
+                    <li data-tech="Python">
+                        <div class="proj-art"><svg viewBox="0 0 120 120" aria-hidden="true" fill="none" stroke="#000" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><rect x="20" y="50" width="80" height="58" fill="#fff"/><path d="M22 16h76l12 30H10z" fill="#fff"/><path d="M41 16l-6 30h25V16zM79 16l6 30h25L98 16z" fill="#070e73"/><path d="M10 46c0 15 25 15 25 0 0 15 25 15 25 0 0 15 25 15 25 0 0 15 25 15 25 0" fill="#fff"/><path d="M10 46h100"/><rect x="66" y="70" width="22" height="38" fill="#FFDC49"/><rect x="32" y="70" width="24" height="20" fill="#070e73"/><path d="M12 108h96"/></svg></div>
+                        <h3>social media dashboards for small businesses</h3>
+                        <p class="proj-meta">capstone, Algonquin College, 2024</p>
+                        <ul class="proj-tech" aria-label="made with"><li>Python</li><li>Streamlit</li></ul>
+                        <p>a platform to help Canadian small businesses make better decisions about their social media. i led our team of four, wrote Python scripts to pull together and clean about 20GB of data, and built dashboards to show what we found. it also had a model that works out whether text sounds positive or negative.</p>
+                    </li>
+                    <li data-tech="Python,Power BI">
+                        <div class="proj-art"><img src="images/mcdonalds-dashboard.jpg" alt="Dashboard of McDonald’s reviews by sentiment, rating and year" loading="lazy"></div>
+                        <h3>what people really think of McDonald’s</h3>
+                        <ul class="proj-tech" aria-label="made with"><li>Python</li><li>Power BI</li></ul>
+                        <p>i started with over 33,000 google reviews of McDonald’s across the US, cleaned them up, and used sentiment analysis to sort them from strongly positive to strongly negative. then i put the results in a dashboard.</p>
+                        <a href="https://github.com/daniellaakpoguma/Data-Analsyt-Portfolio/tree/main/McDonald%27s%20Review%20Analysis" target="_blank" rel="noopener">see it on github</a>
+                    </li>
+                    <li data-tech="">
+                        <div class="proj-art"><svg viewBox="0 0 120 120" aria-hidden="true" fill="none" stroke="#000" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M50 50L92 8M64 50l42-34"/><path d="M26 52c0-12 14-12 14-2 0-14 18-14 18-1 0-13 18-13 18 1 0-10 16-10 16 2" fill="#FFDC49"/><path d="M10 54h100c0 26-17 44-34 48H44C27 98 10 80 10 54z" fill="#fff"/><path d="M18 74h84" stroke="#070e73" stroke-width="7"/><path d="M10 54h100c0 26-17 44-34 48H44C27 98 10 80 10 54z"/><path d="M44 102h32v8H44z" fill="#070e73"/></svg></div>
+                        <h3>solving a problem for Taste Asia</h3>
+                        <p class="proj-meta">SMU Innovation Sprint, january 2026</p>
+                        <p>the innovation sprint gives students a real business problem and asks them to come up with something creative. i worked on one for Taste Asia, and took home 2nd place.</p>
+                    </li>
+                    <li data-tech="Excel">
+                        <div class="proj-art"><img src="images/bakery-dashboard.jpg" alt="Dashboard of bakery orders by time of day, day of the week and item" loading="lazy"></div>
+                        <h3>when is a bakery busiest?</h3>
+                        <ul class="proj-tech" aria-label="made with"><li>Excel</li></ul>
+                        <p>i looked at sales from a small bakery in Korea to see how they change by day of the week and time of day, and built a dashboard to help with things like staffing and stock.</p>
+                        <a href="https://github.com/daniellaakpoguma/Data-Analsyt-Portfolio/tree/main/Microsoft%20Excel/Bakery%20Sales%20Dashboard" target="_blank" rel="noopener">see it on github</a>
+                    </li>
+                    <li data-tech="Python,SQL">
+                        <div class="proj-art"><svg viewBox="0 0 120 120" aria-hidden="true" fill="none" stroke="#000" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M60 24v-4a8 8 0 1 0-8-8M60 24L28 42h64z"/><path d="M44 36l8 0c2 8 14 8 16 0l8 0 4 26 16 46H24l16-46z" fill="#fff"/><path d="M40 62h40l2 10H37z" fill="#070e73"/><path d="M50 84l-5 22M70 84l5 22"/></svg></div>
+                        <h3>scraping second-hand fashion on Poshmark</h3>
+                        <ul class="proj-tech" aria-label="made with"><li>Python</li><li>SQL</li><li>Streamlit</li></ul>
+                        <p>i collected listings from Poshmark’s top 10 categories, including brand, price, size and description. i also made a small app where you type in a keyword and it does the collecting for you.</p>
+                        <a href="https://github.com/daniellaakpoguma/Data-Analsyt-Portfolio/tree/main/Second%20Hand%20Shopping%20Insights" target="_blank" rel="noopener">see it on github</a>
+                    </li>
+                    <li data-tech="Excel">
+                        <div class="proj-art"><img src="images/amazon-prime-dashboard.jpg" alt="Dashboard of Amazon Prime customer value from 2024 to 2030" loading="lazy"></div>
+                        <h3>finding Amazon Prime’s most valuable customers</h3>
+                        <ul class="proj-tech" aria-label="made with"><li>Excel</li></ul>
+                        <p>i took a practice dataset of 2,500 made-up Prime users and estimated how much they’d be worth to the company through 2030. then i built a dashboard you can filter, and turned what i found into recommendations.</p>
+                        <a href="https://github.com/daniellaakpoguma/Data-Analsyt-Portfolio/tree/main/CLV%20Analysis%20On%20Amazon%20Prime%20Users" target="_blank" rel="noopener">see it on github</a>
+                    </li>
+                    <li data-tech="SQL">
+                        <div class="proj-art"><svg viewBox="0 0 120 120" aria-hidden="true" fill="none" stroke="#000" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><rect x="22" y="10" width="54" height="98" rx="4" fill="#070e73"/><path d="M22 10l34 14v84H22z" fill="#fff"/><circle cx="46" cy="64" r="3" fill="#000"/><path d="M66 62h42M94 46l16 16-16 16"/><path d="M10 108h84"/></svg></div>
+                        <h3>why do employees quit?</h3>
+                        <ul class="proj-tech" aria-label="made with"><li>SQL</li></ul>
+                        <p>i used a sample dataset of 1,470 employees to look at who leaves and why. pay stood out: the lowest earners left almost six times as often as the highest earners.</p>
+                        <a href="https://github.com/daniellaakpoguma/Data-Analsyt-Portfolio/tree/main/HR%20Analytics" target="_blank" rel="noopener">see it on github</a>
+                    </li>
+                </ul>
+            </div>
+        </section>
+
         <!--FOOTER Section-->
         <footer class="site-footer">
-            <p>© 2025 Daniella Akpoguma. All rights reserved.</p>
+            <p>© 2026 Daniella Akpoguma. All rights reserved.</p>
             <p>
                 Image credit:
                 <a href="https://picrew.me/en" target="_blank" rel="noopener">
